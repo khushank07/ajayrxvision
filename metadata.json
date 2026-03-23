@@ -1,0 +1,7 @@
+{
+  "name": "AjayRxVision",
+  "description": "Pharma Market Intelligence & Drug Price Analytics Platform for sales teams to analyze competitor prices, track territory performance, and monitor prescription trends.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
